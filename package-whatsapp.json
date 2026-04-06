@@ -1,0 +1,26 @@
+{
+  "name": "cardapionet-whatsapp-server",
+  "version": "1.0.0",
+  "description": "WhatsApp webhook server para CardapioNet usando Baileys",
+  "main": "whatsapp-server.js",
+  "scripts": {
+    "start": "node whatsapp-server.js",
+    "dev": "nodemon whatsapp-server.js"
+  },
+  "keywords": [
+    "whatsapp",
+    "baileys",
+    "cardapionet",
+    "webhook"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2",
+    "@adiwajshing/baileys": "^6.1.0",
+    "qrcode-terminal": "^0.12.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}

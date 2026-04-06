@@ -1,0 +1,1 @@
+{"order_type":"delivery","customer_name":"Teste","customer_phone":"5511999999999","customer_address":{"street":"Rua X","number":"123","neighborhood":"Centro","city":"Porto Velho","state":"RO","cep":"76824-080"},"payment_method":"Dinheiro","items":[{"id":2,"name":"coquet 1L","price":10.00,"quantity":1}],"total":10.00}
